@@ -37,18 +37,18 @@ Topics in _italics_ are high-level themes and may need breaking down into multip
 ### MQTT
 
  - Connect to an MQTT broker
- - publish messages to a topic
+ - Publish messages to a topic
  - Set the topic of a published message
- - publish a retained message to a topic
+ - Publish a retained message to a topic
  - Subscribe to a topic
  - Receive a parsed JSON message
 
 ### WebSockets
 
- - create a websocket listener endpoint
- - send and receive messages using websocket listener
- - connect to an websocket endpoint as a client
- - send and receive messages to websocket client endpoint
+ - Create a websocket listener endpoint
+ - Send and receive messages using websocket listener
+ - Connect to an websocket endpoint as a client
+ - Send and receive messages to websocket client endpoint
 
 ### TCP/UDP
 
@@ -61,11 +61,11 @@ Topics in _italics_ are high-level themes and may need breaking down into multip
 
 ### State machines
 
-### Writing Functions
+### Functions
 
 _Suggest section for functions where we provide simple info on Javascript, how to use the APIs available for function nodes based on [Writing Functions](http://nodered.org/docs/writing-functions)._
 
- - Generate a new message using Javascript function
+ - Generate a new message using Javascript
  - Send data to multiple outputs
  - _see [Writing Functions](http://nodered.org/docs/writing-functions)_
 
