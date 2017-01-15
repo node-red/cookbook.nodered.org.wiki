@@ -23,7 +23,7 @@ If you want to discuss any aspect, come join us in the #docs channel on [slack](
 
 ### HTTP requests
 
- - Simple GET request - https://github.com/node-red/cookbook.nodered.org/pull/1
+ - [Simple GET request](https://cookbook.nodered.org/http/simple-get-request.html)
  - Set the url of a request
  - Set the url of a request using a template
  - Set query string parameters
