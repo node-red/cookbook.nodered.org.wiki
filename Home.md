@@ -67,8 +67,17 @@ _Suggest section for functions where we provide simple info on Javascript, how t
 
  - Generate a new message using Javascript function
  - Send data to multiple outputs
+ - _see [Writing Functions](http://nodered.org/docs/writing-functions)_
 
 ### Error handling
 
  - _catch an error_
  - _retry an action after an error_
+
+### Storage
+
+ - Write data to a local file
+ - Read data from a local file
+ - _for all X in dbs_
+ - _insert data into db X_
+ - _query data from db X_
