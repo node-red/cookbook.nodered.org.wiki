@@ -8,6 +8,8 @@ If you want to contribute a recipe to the cookbook:
 
 If you want to discuss any aspect, come join us in the #docs channel on [slack](https://nodered.org/slack).
 
+Topics in _italics_ are high-level themes and may need breaking down into multiple recipes.
+
 ### HTTP endpoints
  - [Create an HTTP Endpoint](https://cookbook.nodered.org/http/create-an-http-endpoint.html)
  - [Handle query parameters passed to an HTTP endpoint](https://cookbook.nodered.org/http/handle-query-parameters.html)
@@ -20,7 +22,8 @@ If you want to discuss any aspect, come join us in the #docs channel on [slack](
  - [Post form data to a flow](https://cookbook.nodered.org/http/post-form-data-to-a-flow.html)
  - [Post JSON data to a flow](https://cookbook.nodered.org/http/post-json-data-to-a-flow.html)
  - [Work with cookies](https://cookbook.nodered.org/http/work-with-cookies.html)
-
+ - _security_
+ 
 ### HTTP requests
 
  - [Simple GET request](https://cookbook.nodered.org/http/simple-get-request.html)
