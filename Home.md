@@ -1,0 +1,52 @@
+To help co-ordinate content for the cookbook, this wiki will be used to track topics we want to cover.
+
+If you want to contribute a recipe to the cookbook:
+
+ 1. check the list here for topics we want to cover.
+ 2. have a read of the [style guide](https://cookbook.nodered.org/styleguide)
+ 3. clone the repository, add your recipe and send us a pull request
+
+If you want to discuss any aspect, come join us in the #docs channel on [slack](https://nodered.org/slack).
+
+### HTTP endpoints
+ - [Create an HTTP Endpoint](https://cookbook.nodered.org/http/create-an-http-endpoint.html)
+ - [Handle query parameters passed to an HTTP endpoint](https://cookbook.nodered.org/http/handle-query-parameters.html)
+ - [Handle url parameters in an HTTP endpoint](https://cookbook.nodered.org/http/handle-url-parameters.html)
+ - [Access HTTP request headers](https://cookbook.nodered.org/http/access-http-request-headers.html)
+ - [Include data captured in another flow](https://cookbook.nodered.org/http/include-data-from-another-flow.html)
+ - [Serve JSON content](https://cookbook.nodered.org/http/serve-json-content.html)
+ - [Serve a local file](https://cookbook.nodered.org/http/serve-a-local-file.html)
+ - [Post raw data to a flow](https://cookbook.nodered.org/http/post-raw-data-to-a-flow.html)
+ - [Post form data to a flow](https://cookbook.nodered.org/http/post-form-data-to-a-flow.html)
+ - [Post JSON data to a flow](https://cookbook.nodered.org/http/post-json-data-to-a-flow.html)
+ - [Work with cookies](https://cookbook.nodered.org/http/work-with-cookies.html)
+
+### HTTP requests
+
+ - Simple GET request - https://github.com/node-red/cookbook.nodered.org/pull/1
+ - Set the url of a request
+ - Set the url of a request using a template
+ - Set query string parameters
+ - Get a parsed JSON response
+ - Get a binary response
+ - Set a request header
+
+### MQTT
+
+### WebSockets
+
+### TCP/UDP
+
+### Logic/Flow Control
+
+ - _branching a flow_
+ - _looping_
+ - _watchdog - trigger_
+ - _report by exception_
+
+### State machines
+
+### Error handling
+
+ - _catch an error_
+ - _retry an action after an error_
