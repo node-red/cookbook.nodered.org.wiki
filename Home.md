@@ -83,3 +83,8 @@ _Suggest section for functions where we provide simple info on Javascript, how t
  - _query data from db X_
 
 ### Raspberry Pi
+
+### Dashboard
+
+ - colouring text based on value
+ - responsive switches
