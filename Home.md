@@ -27,8 +27,8 @@ Topics in _italics_ are high-level themes and may need breaking down into multip
 ### HTTP requests
 
  - [Simple GET request](https://cookbook.nodered.org/http/simple-get-request.html)
- - Set the url of a request
- - Set the url of a request using a template
+ - Set the url of a request - @mblackstock
+ - Set the url of a request using a template - @mblackstock
  - Set query string parameters
  - Get a parsed JSON response
  - Get a binary response
@@ -88,3 +88,6 @@ _Suggest section for functions where we provide simple info on Javascript, how t
 
  - colouring text based on value
  - responsive switches
+
+### Logging
+ - [_configure for external logging_](https://node-red.slack.com/archives/faq/p1484831451000036)
