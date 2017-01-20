@@ -84,6 +84,10 @@ _Suggest section for functions where we provide simple info on Javascript, how t
 
 ### Raspberry Pi
 
+### Configuration
+
+ - Configure to use SSL using a self signed certificate (https://github.com/TotallyInformation/SelfSigned-Cert-Creator)
+
 ### Dashboard
 
  - colouring text based on value
