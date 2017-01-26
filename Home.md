@@ -27,9 +27,9 @@ Topics in _italics_ are high-level themes and may need breaking down into multip
 ### HTTP requests
 
  - [Simple GET request](https://cookbook.nodered.org/http/simple-get-request.html)
- - Set the url of a request - @mblackstock
- - Set the url of a request using a template - @mblackstock
- - Set query string parameters - @mblackstock
+ - [Set the url of a request](http://cookbook.nodered.org/http/set-request-url.html)
+ - [Set the url of a request using a template](http://cookbook.nodered.org/http/set-request-url-template.html)
+ - [Set query string parameters](http://cookbook.nodered.org/http/set-query-string.html)
  - Get a parsed JSON response
  - Get a binary response
  - Set a request header
