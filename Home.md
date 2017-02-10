@@ -95,8 +95,8 @@ _Suggest section for functions where we provide simple info on Javascript, how t
  - colouring text based on value
  - responsive switches
  - *Angular recipes*
-   - Dealing with not having access to Angular's $scope object (using $watch)
-   - [[Accessing Node-RED's msg object]]
+   - [[How to take actions when data changes]]
+   - [[How to access Node-RED's msg object in the browser]]
 
 ### Logging
  - [_configure for external logging_](https://node-red.slack.com/archives/faq/p1484831451000036)
