@@ -102,6 +102,7 @@ _Suggest section for functions where we provide simple info on Javascript, how t
  - [_configure for external logging_](https://node-red.slack.com/archives/faq/p1484831451000036)
 
 ### Security
+ - [[How to safely expose Node-RED to the Internet]]
  - [[How to stop people editing flows]]
  - [[How to restrict access to all web pages]]
  - [[How to encrypt all traffic between the browser and Node-RED application]]
