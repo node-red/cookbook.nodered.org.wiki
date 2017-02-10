@@ -95,12 +95,14 @@ _Suggest section for functions where we provide simple info on Javascript, how t
  - colouring text based on value
  - responsive switches
  - *Angular recipes*
-   - Dealing with not having access to some Angular built-in features
+   - Dealing with not having access to Angular's $scope object (using $watch)
+   - [[Accessing Node-RED's msg object]]
 
 ### Logging
  - [_configure for external logging_](https://node-red.slack.com/archives/faq/p1484831451000036)
 
 ### Security
- - Restricting logins with the built-in mechanisms
- - HTTPS
- - Using Express middleware to add authentication & authorisation
+ - [[How to stop people editing flows]]
+ - [[How to restrict access to all web pages]]
+ - [[How to encrypt all traffic between the browser and Node-RED application]]
+ - [[Using Express middleware to add authentication & authorisation]]
