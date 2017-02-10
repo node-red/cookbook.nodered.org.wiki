@@ -1,6 +1,6 @@
 Dealing with not having access to Angular's $scope object (using $watch)
 
-`
+```
 <div ng-bind-html="msg.payload"></div>
 <script>
 //console.dir(scope) // this also works
@@ -20,4 +20,4 @@ Dealing with not having access to Angular's $scope object (using $watch)
     
 })(scope)
 </script>
-`
+```
