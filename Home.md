@@ -81,6 +81,8 @@ _Suggest section for functions where we provide simple info on Javascript, how t
  - _for all X in dbs_
  - _insert data into db X_
  - _query data from db X_
+ - _Collect data in memory temporarily_
+ - _Collect data and periodically save in a database_
 
 ### Raspberry Pi
 
