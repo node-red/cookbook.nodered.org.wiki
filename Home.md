@@ -94,6 +94,13 @@ _Suggest section for functions where we provide simple info on Javascript, how t
 
  - colouring text based on value
  - responsive switches
+ - *Angular recipes*
+   - Dealing with not having access to some Angular built-in features
 
 ### Logging
  - [_configure for external logging_](https://node-red.slack.com/archives/faq/p1484831451000036)
+
+### Security
+ - Restricting logins with the built-in mechanisms
+ - HTTPS
+ - Using Express middleware to add authentication & authorisation
