@@ -4,6 +4,8 @@ What needs to be done to make NR secure when exposed to the Internet?
 
 - Always use HTTPS to encrypt the traffic between the client browser and the Node-RED service.
 - Consider using a non-standard IP PORT >1024
+
+  Obscures the fact that it is Node-RED, mitigates against automated attacks. Use >1024, lower ports may open privileged access.
 - Apply protection to the editor and admin API (using the built-in password security adminAuth or using ExpressJS middleware)
 - Apply protection to the user interface pages (using the built in password security httpNodeAuther and httpStaticAuth or using ExpressJS middleware)
 - Consider putting Node-RED behind an reverse proxy such as NGINX, HAproxy or Apache Web Server
