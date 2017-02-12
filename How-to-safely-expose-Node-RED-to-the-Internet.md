@@ -2,7 +2,10 @@ These are notes and ideas prior to writing a recipe for the cookbook.
 
 What needs to be done to make NR secure when exposed to the Internet?
 
-- Always use HTTPS to encrypt the traffic between the client browser and the Node-RED service.
+- Always use HTTPS to encrypt the traffic between the client browser and the Node-RED service
+
+  Can use NR itself to host the cert (see my script), use a front-end proxy (NGINX, HA-Proxy or Apache web) or use an external 3rd party service such as Cloudflare.
+
 - Consider using a non-standard IP PORT >1024
 
   Obscures the fact that it is Node-RED, mitigates against automated attacks. Use >1024, lower ports may open privileged access.
