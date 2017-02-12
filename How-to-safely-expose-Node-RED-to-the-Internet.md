@@ -4,7 +4,7 @@ What needs to be done to make NR secure when exposed to the Internet?
 
 - Always use HTTPS to encrypt the traffic between the client browser and the Node-RED service
 
-  Can use NR itself to host the cert (see my script), use a front-end proxy (NGINX, HA-Proxy or Apache web) or use an external 3rd party service such as Cloudflare.
+  Can use NR itself to host the cert (see [my script](https://github.com/TotallyInformation/SelfSigned-Cert-Creator)), use a front-end proxy (NGINX, HA-Proxy or Apache web) or use an external 3rd party service such as Cloudflare.
 
 - Consider using a non-standard IP PORT >1024
 
