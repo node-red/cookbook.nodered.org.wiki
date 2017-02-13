@@ -68,6 +68,7 @@ _Suggest section for functions where we provide simple info on Javascript, how t
  - Generate a new message using Javascript
  - Send data to multiple outputs
  - _see [Writing Functions](http://nodered.org/docs/writing-functions)_
+ - How do I access different parts of the msg object? (see [here](https://groups.google.com/d/msg/node-red/qA6e5nucziE/D12qkmikCwAJ) for examples)
 
 ### Error handling
 
