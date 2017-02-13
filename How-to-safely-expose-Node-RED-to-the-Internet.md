@@ -13,7 +13,7 @@ What needs to be done to make NR secure when exposed to the Internet?
 - Apply protection to the user interface pages (using the built in password security httpNodeAuther and httpStaticAuth or using ExpressJS middleware)
 - Consider putting Node-RED behind an reverse proxy such as NGINX, HAproxy or Apache Web Server. Or IIS on Windows/Azure.
 
-  Can use those to terminate https, possibly provide a login front-end, mitigate various attacks and potentially provide better performance. [Phusion Passenger(https://www.phusionpassenger.com/) can also help with Node.JS performance and keeping things running.
+  Can use those to terminate https, possibly provide a login front-end, mitigate various attacks and potentially provide better performance. [Phusion Passenger](https://www.phusionpassenger.com/) can also help with Node.JS performance and keeping things running.
 
 - Consider preventing direct access to the Node-RED web service by using a content delivery network such as Cloudflare
 
