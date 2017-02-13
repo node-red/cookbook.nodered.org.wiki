@@ -90,6 +90,7 @@ _Suggest section for functions where we provide simple info on Javascript, how t
 ### Configuration
 
  - Configure to use SSL using a self signed certificate (https://github.com/TotallyInformation/SelfSigned-Cert-Creator)
+ - [[How can I make reinstallation of nodes easier]]? On a Node.JS upgrade for example
 
 ### Dashboard
 
