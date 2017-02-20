@@ -48,7 +48,7 @@ Topics in _italics_ are high-level themes and may need breaking down into multip
  - Create a websocket listener endpoint 
  - Send and receive messages using websocket listener
  - Connect to an websocket endpoint as a client  
- - Send and receive messages to websocket client endpoint - @sreelatha-s
+ - Send and receive messages to websocket client endpoint 
 
 ### TCP/UDP
 
