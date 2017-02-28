@@ -86,6 +86,7 @@ _Suggest section for functions where we provide simple info on Javascript, how t
  - _query data from db X_
  - _Collect data in memory temporarily_
  - _Collect data and periodically save in a database_
+ - How to use the storage plugin to save flows to a database
 
 ### Raspberry Pi
 
