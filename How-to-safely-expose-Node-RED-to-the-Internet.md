@@ -18,3 +18,7 @@ What needs to be done to make NR secure when exposed to the Internet?
 - Consider preventing direct access to the Node-RED web service by using a content delivery network such as Cloudflare
 
   Can use that to provide better https security and to mitigate various attacks. Only allow Internet access to NR from Cloudflare. All external traffic is then forced through the CDN.
+
+# Alternatives
+
+[ngrok](https://ngrok.com/) is able to create a secure link from a machine on the internal network via an externally hosted site. The basic service is designed primarily for testing but should work well. It is particularly useful for setting up HTTPS callback locations for API connections such as the Facebook API which doesn't work with self-signed certificates. Just remember that you are effectively creating a point connection to a specific IP/port inside your local network. [Example](http://javascript-jedi.com/facebook-messenger-chatbot-redbot/).
