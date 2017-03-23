@@ -26,3 +26,6 @@ What needs to be done to make NR secure when exposed to the Internet?
 # Other Notes for incorporating:
 
 - [Discussion on JWT and front-end reverse proxies](https://groups.google.com/forum/#!searchin/node-red/http$20in$20authentication|sort:relevance/node-red/NVDi0ko-qs0/VFQIt4sCAgAJ) with a resulting blog post [here](https://www.compose.com/articles/authenticating-node-red-with-jsonwebtoken/) and the [node-red-contrib-auth](https://www.npmjs.com/package/node-red-contrib-auth) node which provides helpers for simple JWT based auth (it doesn't actually do the auth though).
+- Using basic auth with the http in node
+  
+  You need https otherwise you are exposing the login data to the Internet. Basic auth will pass a header which can be checked downstream of the http in node. You have to turn on basic auth for all paths though, using the httpNodeAuth setting unless you can persuade the calling entity to send the auth header without being requested.
