@@ -16,26 +16,95 @@ Now carry on and read why you should immediately (within a few seconds) pull the
 
 # What needs to be done to make NR secure when exposed to the Internet?
 
-- Always use HTTPS to encrypt the traffic between the client browser and the Node-RED service
+- Always use TLS (HTTPS) to encrypt the traffic between the client browser and the Node-RED service
 
-  Can use NR itself to host the cert (see [my script](https://github.com/TotallyInformation/SelfSigned-Cert-Creator)), use a front-end proxy (NGINX, HA-Proxy or Apache web) or use an external 3rd party service such as Cloudflare.
+  You can use Node-RED itself to host the cert (see 
+  [this script](https://github.com/TotallyInformation/SelfSigned-Cert-Creator)), 
+  use a front-end proxy (NGINX, HA-Proxy or Apache web) 
+  or use an external 3rd party service such as Cloudflare.
 
 - Consider using a non-standard IP PORT >1024
 
-  Obscures the fact that it is Node-RED, mitigates against automated attacks. Use >1024, lower ports may open privileged access.
-- Apply protection to the editor and admin API (using the built-in password security adminAuth or using ExpressJS middleware)
-- Apply protection to the user interface pages (using the built in password security httpNodeAuther and httpStaticAuth or using ExpressJS middleware)
+  This obscures the fact that you are using Node-RED and it helps mitigate against automated attacks. 
+  Use ports higher than 1024, lower ports generally require running you app with admin or root privileges which
+  may create additional security weaknesses.
+
+- Apply protection to the editor and admin API 
+
+  This is done using the built-in password security configuration setting `adminAuth`.
+
+  This can be a simple list of user names and hashed passwords or could be a function which allows other
+  authentication schemes to be used. (An example of another scheme other than the simplistic one in the 
+  docs would be helpful but I don't have one at present).
+
+- Apply protection to the user interface pages - See section "User Interface Security" below.
 - Consider putting Node-RED behind an reverse proxy such as NGINX, HAproxy or Apache Web Server. Or IIS on Windows/Azure.
 
-  Can use those to terminate https, possibly provide a login front-end, mitigate various attacks and potentially provide better performance. [Phusion Passenger](https://www.phusionpassenger.com/) can also help with Node.JS performance and keeping things running.
+  You can use those to terminate https, possibly provide a login front-end, mitigate various attacks and 
+  potentially provide better performance. [Phusion Passenger](https://www.phusionpassenger.com/) can also 
+  help with Node.JS performance and keeping things running.
 
 - Consider preventing direct access to the Node-RED web service by using a content delivery network such as Cloudflare
 
-  Can use that to provide better https security and to mitigate various attacks. Only allow Internet access to NR from Cloudflare. All external traffic is then forced through the CDN.
+  You can use this to provide better https security and to mitigate various attacks. This has the significant
+  advantage that you only need a private (self-signed) certificate in Node-RED. Normally, a private certificate
+  causes pain to end users as browsers assume it is "insecure" which is wrong. However, CloudFlare provides
+  its own, publicly signed, certificate which is accepted by browsers.
+
+  If you do use this method, only allow Internet access to Node-RED from Cloudflare. 
+  All external traffic is then forced through the protection features and certificate of the CDN.
+  This is achieved using a firewall and configuring it to only accept connections to the Node-RED service
+  from a CloudFlare server. You can use your router to do this or the built-in firewall of the operating system.
+
+## User Interface Security
+
+Node-RED has some built-in user interface security that allows you to fairly easily apply access restrictions to pages destined for users (as opposed to the admin/editor UI).
+
+Please don't forget however that you **must** configure Node-RED to require TLS security (HTTPS). Without that, adding these methods is pointless.
+
+Also, a small warning, the contributed nodes have not necessarily been extensively tested for security issues.
+Probably best to remember this and perform your own testing accordingly. Security is easy to get wrong.
+
+### `httpNodeAuth` and `httpStaticAuth` settings
+
+This is the simplest but least flexible method. It is described at the end of the 
+[security](https://nodered.org/docs/security) page of the Node-RED documentation.
+
+It only supports a single user however and it applies to **all** of the user pages served by Node-RED
+including the Dashboard. (`httpStaticAuth` separately controls access to "static" resources).
+
+### ExpressJS middleware - `httpNodeMiddleware` setting
+
+This setting allows you to add ExpressJS middleware to all of the `http in` nodes. So you could add any
+authentication and authorisation scheme that is compatible with Express's middleware such as the excellent
+[Passport](http://passportjs.org/).
+
+### Contributed Node: `node-red-contrib-httpauth`
+
+`[node-red-contrib-httpauth](http://flows.nodered.org/node/node-red-contrib-httpauth)` adds a single node called `http auth` to the pallette. You add this downstream of an `http in` node and it adds HTTP Basic or Digest authentication to the route defined in the `http in` node.
+
+Credentials are defined in the node's configuration or in an external file.
+
+### Contributed Node: `node-red-contrib-http-auth0`
+
+`[`node-red-contrib-http-auth0`](https://flows.nodered.org/node/node-red-contrib-http-auth0)` is similar to the auth node above but uses the external authentication provider [Auth0](https://auth0.com/). Fine as long as you trust Auth0 and are happy with all of your authentication requests going via their servers.
+
+### Contributed Node: `node-red-contrib-auth`
+
+Note that `[node-red-contrib-auth](https://flows.nodered.org/node/node-red-contrib-auth)` does not actually provide authentication, it is simply a helper for using JWT. It should be possible, therefore to use it as part of an authentication flow.
 
 # Alternatives
 
-[ngrok](https://ngrok.com/) is able to create a secure link from a machine on the internal network via an externally hosted site. The basic service is designed primarily for testing but should work well. It is particularly useful for setting up HTTPS callback locations for API connections such as the Facebook API which doesn't work with self-signed certificates. Just remember that you are effectively creating a point connection to a specific IP/port inside your local network. [Example](http://javascript-jedi.com/facebook-messenger-chatbot-redbot/).
+[ngrok](https://ngrok.com/) acts like a reverse proxy and is able to create a secure link from a machine on the internal network via an __externally site__, hosted by ngrok themselves.
+
+The basic service is designed primarily for testing but should work well. It is particularly useful for setting up HTTPS callback locations for API connections such as the Facebook API which doesn't work with self-signed certificates.
+
+Just remember that you are effectively creating a connection for external services to a specific IP/port 
+__inside__ your local network.  [Example](http://javascript-jedi.com/facebook-messenger-chatbot-redbot/). 
+As such you have to trust the ngrok web services security and privacy processes.
+
+The advantage is that, because ngrok reaches out to its intermediary service, you don't have to make any changes
+to your router/firewall for it to work.
 
 # Other Notes for incorporating:
 
