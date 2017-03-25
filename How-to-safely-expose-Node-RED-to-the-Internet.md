@@ -15,6 +15,8 @@ These are notes and ideas prior to writing a recipe for the cookbook.
 
   It is possible that using Socket.IO may provide some additional security, I am looking into it.
 
+  Also see the discussion here: https://groups.google.com/forum/#!topic/node-red/VNmDJQBStgo
+
 # Other Notes for incorporating
 
 - [Discussion on JWT and front-end reverse proxies](https://groups.google.com/forum/#!searchin/node-red/http$20in$20authentication|sort:relevance/node-red/NVDi0ko-qs0/VFQIt4sCAgAJ) with a resulting blog post [here](https://www.compose.com/articles/authenticating-node-red-with-jsonwebtoken/) and the [node-red-contrib-auth](https://www.npmjs.com/package/node-red-contrib-auth) node which provides helpers for simple JWT based auth (it doesn't actually do the auth though).
