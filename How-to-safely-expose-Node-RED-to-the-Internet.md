@@ -1,5 +1,18 @@
 These are notes and ideas prior to writing a recipe for the cookbook.
 
+# What is missing?
+
+- Websocket security!
+
+  I know that websockets follow the protocol stream of Node-RED itself (http or https). but it isn't
+  clear whether they inherit any other protection such as basic auth - anyone know the answer?
+
+# Other Notes for incorporating
+
+- [Discussion on JWT and front-end reverse proxies](https://groups.google.com/forum/#!searchin/node-red/http$20in$20authentication|sort:relevance/node-red/NVDi0ko-qs0/VFQIt4sCAgAJ) with a resulting blog post [here](https://www.compose.com/articles/authenticating-node-red-with-jsonwebtoken/) and the [node-red-contrib-auth](https://www.npmjs.com/package/node-red-contrib-auth) node which provides helpers for simple JWT based auth (it doesn't actually do the auth though).
+
+***
+
 # How to connect Node-RED to the Internet?
 
 If you don't know anything about networking, you might need to read the quick explanation lower down.
@@ -106,13 +119,6 @@ As such you have to trust the ngrok web services security and privacy processes.
 
 The advantage is that, because ngrok reaches out to its intermediary service, you don't have to make any changes
 to your router/firewall for it to work.
-
-# Other Notes for incorporating:
-
-- [Discussion on JWT and front-end reverse proxies](https://groups.google.com/forum/#!searchin/node-red/http$20in$20authentication|sort:relevance/node-red/NVDi0ko-qs0/VFQIt4sCAgAJ) with a resulting blog post [here](https://www.compose.com/articles/authenticating-node-red-with-jsonwebtoken/) and the [node-red-contrib-auth](https://www.npmjs.com/package/node-red-contrib-auth) node which provides helpers for simple JWT based auth (it doesn't actually do the auth though).
-- Using basic auth with the http in node
-  
-  You need https otherwise you are exposing the login data to the Internet. Basic auth will pass a header which can be checked downstream of the http in node. You have to turn on basic auth for all paths though, using the httpNodeAuth setting unless you can persuade the calling entity to send the auth header without being requested.
 
 # Explanation of network basics
 
