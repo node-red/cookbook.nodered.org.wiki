@@ -4,8 +4,16 @@ These are notes and ideas prior to writing a recipe for the cookbook.
 
 - Websocket security!
 
-  I know that websockets follow the protocol stream of Node-RED itself (http or https). but it isn't
-  clear whether they inherit any other protection such as basic auth - anyone know the answer?
+  **Websockets do not inherit ANY security features other than TLS**
+
+  For this reason, it cannot be recommended to expose any page using raw websockets (ws: or wss:) over
+  the Internet __if you need any level of security at all__. E.g. **DO NOT** use websockets if you are
+  allowing your system to be controlled over the Internet from a Node-RED delivered page with websockets - including
+  Dashboard!
+
+  This needs a lot more work before we could consider Node-RED websockets in any way "secure".
+
+  It is possible that using Socket.IO may provide some additional security, I am looking into it.
 
 # Other Notes for incorporating
 
