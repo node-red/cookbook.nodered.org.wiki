@@ -85,6 +85,9 @@ Now carry on and read why you should immediately (within a few seconds) pull the
   This is achieved using a firewall and configuring it to only accept connections to the Node-RED service
   from a CloudFlare server. You can use your router to do this or the built-in firewall of the operating system.
 
+- Limit the use of websocket connections to non-sensitive use only or add additional processing to apply
+  authentication and authorisation controls to the socket.
+
 ## User Interface Security
 
 Node-RED has some built-in user interface security that allows you to fairly easily apply access restrictions to pages destined for users (as opposed to the admin/editor UI).
