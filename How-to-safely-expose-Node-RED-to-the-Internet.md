@@ -15,7 +15,12 @@ These are notes and ideas prior to writing a recipe for the cookbook.
 
   It is possible that using Socket.IO may provide some additional security, I am looking into it.
 
-  Also see the discussion here: https://groups.google.com/forum/#!topic/node-red/VNmDJQBStgo
+  Note that this does represent a real risk. But currently the risk is tiny as knowledge and penetration
+  of Node-RED into the rest of the real world is still limited. None the less, it is important to understand
+  the current limitations. While waiting for native changes to websocket processing, please take this into
+  account and don't expose sensitive systems to the Internet - E.g Might not be the wisest thing to do to
+  put your boiler controls onto the Internet using Dashboard switches (because they use websockets) without
+  additional protection.
 
 # Other Notes for incorporating
 
