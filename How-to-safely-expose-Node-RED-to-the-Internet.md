@@ -25,8 +25,9 @@ Now carry on and read why you should immediately (within a few seconds) pull the
 
 - Consider using a non-standard IP PORT >1024
 
-  This obscures the fact that you are using Node-RED and it helps mitigate against automated attacks. 
-  Use ports higher than 1024, lower ports generally require running you app with admin or root privileges which
+  This obscures the fact that you are using Node-RED and it helps mitigate against automated attacks.
+ 
+  Use ports higher than 1024. Lower ports generally require running your app with admin or root privileges which
   may create additional security weaknesses.
 
 - Apply protection to the editor and admin API 
