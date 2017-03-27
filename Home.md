@@ -30,9 +30,9 @@ Topics in _italics_ are high-level themes and may need breaking down into multip
  - [Set the url of a request](http://cookbook.nodered.org/http/set-request-url.html)
  - [Set the url of a request using a template](http://cookbook.nodered.org/http/set-request-url-template.html)
  - [Set query string parameters](http://cookbook.nodered.org/http/set-query-string.html)
- - Get a parsed JSON response - @mblackstock
- - Get a binary response
- - Set a request header
+ - [Get a parsed JSON response](http://cookbook.nodered.org/http/parse-json-response.html)
+ - [Get a binary response](http://cookbook.nodered.org/http/get-binary-response.html)
+ - [Set a request header](http://cookbook.nodered.org/http/set-request-header.html)
 
 ### MQTT
 
