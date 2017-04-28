@@ -27,3 +27,22 @@ Here is a list of the critical files to backup. However, it is **not** safe to a
 - `package.json`
 
   If used (will be standard from Node-RED version 0.17), defines the extra npm modules installed such as node-red-contrib-* nodes.
+
+- `libs` folder
+
+  This contains snippets of flows and JS code saved from the Node-RED admin UI as part of the "Library" feature.
+
+# How to restore
+
+TBC
+
+Firstly start by restoring the backup to `~/.node-red` or your chosen `userDir`.
+
+If you have maintained a package.json, you can then:
+
+    cd ~/.node-red
+    npm install
+
+Then start node-red and everything should be back to where you started.
+
+If you haven't maintained a package.json, you will need to install each required module. If you miss one that is in use in your flows, Node-RED will warn you on the console output.
