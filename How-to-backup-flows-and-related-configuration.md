@@ -1,6 +1,6 @@
 # Where are things that need backing up?
 
-If Node-RED has been installed as standard, all user files should be contained in `~/.node-red` unless the `userDir` setting has been changed in `~/.node-red/settings.js`. `~` refers to the home folder of the user that *runs* Node-RED. (on Windows, `~` is available in PowerShell but in the older cmd shell, you should use `%USERPROFILE` instead).
+If Node-RED has been installed as standard, all user files should be contained in `~/.node-red` unless the `userDir` setting has been changed in `~/.node-red/settings.js`. `~` refers to the home folder of the user that *runs* Node-RED. (on Windows, `~` is available in PowerShell but in the older cmd shell, you should use `%USERPROFILE%` instead).
 
 It is also possible to start Node-RED with parameters that override the location of the `userDir` (`--userDir` or `-u`) and/or the `settings.js` file (`--settings` or `-s`).
 
