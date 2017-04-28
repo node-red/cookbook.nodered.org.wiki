@@ -18,7 +18,7 @@ Here is a list of the critical files to backup. However, it is **not** safe to a
 
 - `.config.json`
 
-  This contains any configuration nodes.
+  This contains the current configuration being used. Includes a list of all of the modules and node types that are being loaded with their versions.
 
 - `settings.js`
 
