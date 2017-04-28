@@ -32,6 +32,14 @@ Here is a list of the critical files to backup. However, it is **not** safe to a
 
   This contains snippets of flows and JS code saved from the Node-RED admin UI as part of the "Library" feature.
 
+- `.sessions.json` (if it exists)
+
+  Session information
+
+- `nodes` folder (if it exists)
+
+  Not used as much now but allows manually installed nodes.
+
 # How to restore
 
 TBC
