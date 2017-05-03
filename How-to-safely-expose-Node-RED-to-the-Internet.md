@@ -48,7 +48,7 @@ Now carry on and read why you should immediately (within a few seconds) pull the
 
   You can use Node-RED itself to host the cert (see 
   [this script](https://github.com/TotallyInformation/SelfSigned-Cert-Creator)), 
-  use a front-end proxy (NGINX, HA-Proxy or Apache web) 
+  use a reverse proxy ([NGINX](https://www.digitalocean.com/community/tutorials/how-to-connect-your-internet-of-things-with-node-red-on-ubuntu-16-04), HA-Proxy or Apache web) 
   or use an external 3rd party service such as Cloudflare.
 
 - Consider using a non-standard IP PORT >1024
