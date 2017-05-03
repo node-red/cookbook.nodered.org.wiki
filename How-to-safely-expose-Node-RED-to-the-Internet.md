@@ -113,17 +113,17 @@ authentication and authorisation scheme that is compatible with Express's middle
 
 ### Contributed Node: `node-red-contrib-httpauth`
 
-`[node-red-contrib-httpauth](http://flows.nodered.org/node/node-red-contrib-httpauth)` adds a single node called `http auth` to the pallette. You add this downstream of an `http in` node and it adds HTTP Basic or Digest authentication to the route defined in the `http in` node.
+[`node-red-contrib-httpauth`](http://flows.nodered.org/node/node-red-contrib-httpauth) adds a single node called `http auth` to the pallette. You add this downstream of an `http in` node and it adds HTTP Basic or Digest authentication to the route defined in the `http in` node.
 
 Credentials are defined in the node's configuration or in an external file.
 
 ### Contributed Node: `node-red-contrib-http-auth0`
 
-`[`node-red-contrib-http-auth0`](https://flows.nodered.org/node/node-red-contrib-http-auth0)` is similar to the auth node above but uses the external authentication provider [Auth0](https://auth0.com/). Fine as long as you trust Auth0 and are happy with all of your authentication requests going via their servers.
+[`node-red-contrib-http-auth0`](https://flows.nodered.org/node/node-red-contrib-http-auth0) is similar to the auth node above but uses the external authentication provider [Auth0](https://auth0.com/). Fine as long as you trust Auth0 and are happy with all of your authentication requests going via their servers.
 
 ### Contributed Node: `node-red-contrib-auth`
 
-Note that `[node-red-contrib-auth](https://flows.nodered.org/node/node-red-contrib-auth)` does not actually provide authentication, it is simply a helper for using JWT. It should be possible, therefore to use it as part of an authentication flow.
+Note that [`node-red-contrib-auth`](https://flows.nodered.org/node/node-red-contrib-auth) does not actually provide authentication, it is simply a helper for using JWT. It should be possible, therefore to use it as part of an authentication flow.
 
 # Alternatives
 
