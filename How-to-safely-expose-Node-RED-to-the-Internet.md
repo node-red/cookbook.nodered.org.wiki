@@ -67,7 +67,7 @@ Now carry on and read why you should immediately (within a few seconds) pull the
   docs would be helpful but I don't have one at present).
 
 - Apply protection to the user interface pages - See section "User Interface Security" below.
-- Consider putting Node-RED behind an reverse proxy such as NGINX, HAproxy or Apache Web Server. Or IIS on Windows/Azure.
+- Consider putting Node-RED behind an reverse proxy such as [NGINX](https://www.digitalocean.com/community/tutorials/how-to-connect-your-internet-of-things-with-node-red-on-ubuntu-16-04), HAproxy or Apache Web Server. Or IIS on Windows/Azure.
 
   You can use those to terminate https, possibly provide a login front-end, mitigate various attacks and 
   potentially provide better performance. [Phusion Passenger](https://www.phusionpassenger.com/) can also 
