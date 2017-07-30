@@ -37,7 +37,7 @@ Topics in _italics_ are high-level themes and may need breaking down into multip
 ### MQTT
 
  - [[MQTT Basics]]
- - Connect to an MQTT broker
+ - [[Connect to an MQTT broker]]
  - Publish messages to a topic
  - Set the topic of a published message
  - Publish a retained message to a topic
