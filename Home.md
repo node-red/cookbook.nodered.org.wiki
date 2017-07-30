@@ -12,6 +12,26 @@ Topics in _italics_ are high-level themes and may need breaking down into multip
 ### Basics
   see [Basics](https://cookbook.nodered.org/basic)
 
+#### Messages
+
+ - Set a message property to a fixed value
+ - Delete a message property
+ - Move a message property
+ - Map a property between different numeric ranges
+
+#### Flow control
+
+ - Trigger a flow whenever Node-RED starts
+ - Trigger a flow at regular intervals
+ - Trigger a flow at a specific time
+ - Route a message based on one of its properties
+ - Route a message based on a context property
+ - Perform an operation on each element in an array
+ - Trigger a flow if a message isn’t received after a defined time
+ - Limit the rate of messages passing through a flow
+ - Trigger a flow when a message property changes value
+ - Create a simple state machine
+
 ### HTTP endpoints
  - [Create an HTTP Endpoint](https://cookbook.nodered.org/http/create-an-http-endpoint.html)
  - [Handle query parameters passed to an HTTP endpoint](https://cookbook.nodered.org/http/handle-query-parameters.html)
