@@ -39,7 +39,7 @@ Topics in _italics_ are high-level themes and may need breaking down into multip
  - [[MQTT Basics]]
  - [Connect to an MQTT broker](https://github.com/SenseTecnic/cookbook.nodered.org/blob/mqtt-recipes-1/mqtt/connect-to-broker.md)
  - [Publish messages to a topic](https://github.com/SenseTecnic/cookbook.nodered.org/blob/mqtt-recipes-1/mqtt/publish-to-topic.md)
- - [Set the topic of a published message](https://github.com/SenseTecnic/cookbook.nodered.org/blob/mqtt-recipes-1/mqtt/set-published-topic.md)
+ - [Set the topic of a published message](https://github.com/SenseTecnic/cookbook.nodered.org/blob/mqtt-recipes-1/mqtt/set-publish-topic.md)
  - [Publish a retained message to a topic](https://github.com/SenseTecnic/cookbook.nodered.org/blob/mqtt-recipes-1/mqtt/publish-retained-message.md)
  - [Subscribe to a topic](https://github.com/SenseTecnic/cookbook.nodered.org/blob/mqtt-recipes-1/mqtt/subscribe-to-topic.md)
  - [Receive a parsed JSON message](https://github.com/SenseTecnic/cookbook.nodered.org/blob/mqtt-recipes-1/mqtt/receive-json.md)
