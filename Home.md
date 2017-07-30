@@ -9,6 +9,8 @@ If you want to contribute a recipe to the cookbook:
 If you want to discuss any aspect, come join us in the #docs channel on [slack](https://nodered.org/slack).
 
 Topics in _italics_ are high-level themes and may need breaking down into multiple recipes.
+### Basics
+  see [Basics](https://cookbook.nodered.org/basics)
 
 ### HTTP endpoints
  - [Create an HTTP Endpoint](https://cookbook.nodered.org/http/create-an-http-endpoint.html)
