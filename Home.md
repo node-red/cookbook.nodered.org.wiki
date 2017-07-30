@@ -32,6 +32,20 @@ Topics in _italics_ are high-level themes and may need breaking down into multip
  - Trigger a flow when a message property changes value
  - Create a simple state machine
 
+#### Error handling
+
+ - Trigger a flow when a node throws an error
+ - Automatically retry an action after an error
+
+#### Working with data formats
+
+ - Convert to/from JSON
+ - Convert to/from XML
+ - Convert to/from YAML
+ - Convert to/from CSV
+ - Extracting data from an HTML page
+ - Split text into one message per line
+
 ### HTTP endpoints
  - [Create an HTTP Endpoint](https://cookbook.nodered.org/http/create-an-http-endpoint.html)
  - [Handle query parameters passed to an HTTP endpoint](https://cookbook.nodered.org/http/handle-query-parameters.html)
