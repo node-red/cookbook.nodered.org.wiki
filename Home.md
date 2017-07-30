@@ -79,6 +79,7 @@ Topics in _italics_ are high-level themes and may need breaking down into multip
  - [Publish a retained message to a topic](https://github.com/SenseTecnic/cookbook.nodered.org/blob/mqtt-recipes-1/mqtt/publish-retained-message.md)
  - [Subscribe to a topic](https://github.com/SenseTecnic/cookbook.nodered.org/blob/mqtt-recipes-1/mqtt/subscribe-to-topic.md)
  - [Receive a parsed JSON message](https://github.com/SenseTecnic/cookbook.nodered.org/blob/mqtt-recipes-1/mqtt/receive-json.md)
+ - Connect securely to an MQTT Broker
 
 ### WebSockets
 
