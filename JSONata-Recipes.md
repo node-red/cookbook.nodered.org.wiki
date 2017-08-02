@@ -9,6 +9,14 @@
       "aFlowVariable": $flowContext('flowVariableName')
     } )
 
+### Extract specific element from a context variable
+This shows how to extract an element from a context variable based on the msg.topic and assuming you have a variable that is keyed on topic. An example might be a global variable keyed on sensor ID that contains sensor locations where you want to add the location to the data from the sensor to pass on to MQTT.
+
+    {
+       "location": $globalContext('locations["' & topic & '"]'),
+       "origPayload": payload
+    }
+
 ### Accessing msg
 Object entities are exposed directly as names, e.g. msg.payload is accessed simply as "payload". If you want to access the whole msg object, you need to use the "$" variable at the top level of your expression. e.g.
 
@@ -22,12 +30,6 @@ would return the unique message id. If you end up using functions or other enclo
 Use Set against msg.topic and use the following JSONata expression:
 
     "EXTRA/LEVELS/" & topic
-
-### Add metadata to a msg.payload object
-Use Set against msg.payload. The following expression will return a new msg.payload object incorporating
-
-    {
-    }
 
 ### Recreate the msg on the msg.payload
 Sometimes you might want to move the content of the msg to msg.payload. For example, if you wanted to send the msg as a debug to MQTT. You cannot do this directly (setting msg.payload to $) as the system thinks this is a circular reference and blocks it. So you have to recreate the msg manually. I include a list of the msg's keys so that you can know if you missed anything.
