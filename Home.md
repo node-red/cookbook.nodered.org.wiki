@@ -45,6 +45,7 @@ Topics in _italics_ are high-level themes and may need breaking down into multip
  - Convert to/from CSV
  - Extracting data from an HTML page
  - Split text into one message per line
+ - [[JSONata Recipes]]
 
 ### HTTP endpoints
  - [Create an HTTP Endpoint](https://cookbook.nodered.org/http/create-an-http-endpoint.html)
