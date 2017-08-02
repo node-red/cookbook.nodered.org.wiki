@@ -58,7 +58,7 @@ Topics in _italics_ are high-level themes and may need breaking down into multip
  - [Post form data to a flow](https://cookbook.nodered.org/http/post-form-data-to-a-flow.html)
  - [Post JSON data to a flow](https://cookbook.nodered.org/http/post-json-data-to-a-flow.html)
  - [Work with cookies](https://cookbook.nodered.org/http/work-with-cookies.html)
- - _security_
+ - Secure my HTTP flow endpoints
  
 ### HTTP requests
 
