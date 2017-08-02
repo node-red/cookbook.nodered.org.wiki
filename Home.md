@@ -45,7 +45,6 @@ Topics in _italics_ are high-level themes and may need breaking down into multip
  - Convert to/from CSV
  - Extracting data from an HTML page
  - Split text into one message per line
- - [[JSONata Recipes]]
 
 ### HTTP endpoints
  - [Create an HTTP Endpoint](https://cookbook.nodered.org/http/create-an-http-endpoint.html)
@@ -110,6 +109,9 @@ _Suggest section for functions where we provide simple info on Javascript, how t
  - Access different parts of a msg object (see [here](https://groups.google.com/d/msg/node-red/qA6e5nucziE/D12qkmikCwAJ) for examples)
  - Calculate a result using messages from two different inputs
 
+### JSONata
+
+ - [[JSONata Recipes]]
 
 ### Error handling
 
