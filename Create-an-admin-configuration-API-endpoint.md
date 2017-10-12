@@ -8,7 +8,9 @@ The approved way to do this is for the node to register an extra http endpoint t
 
 The following is copied from Nick's StackOverflow answer:
 
-```
+
+***
+
 The standard model used in Node-RED is for the node to register its own admin http endpoint that can be used to query the information it needs. You can see this in action with the Serial node.
 
 The Serial node edit dialog lists the currently connected serial devices for you to pick from.
@@ -36,4 +38,3 @@ Its edit dialog then queries that endpoint from here: https://github.com/node-re
 Key points:
 
  - here the url must not begin with a `/`. That ensures the request is made relative to wherever the editor is being served from - you cannot assume it is being served from `/`.
-```
