@@ -60,6 +60,7 @@ Topics in _italics_ are high-level themes and may need breaking down into multip
  - [Work with cookies](https://cookbook.nodered.org/http/work-with-cookies.html)
  - Secure my HTTP flow endpoints
  - Create a web-based file upload capability ([ref](https://groups.google.com/forum/#!topic/node-red/wVreRiBOoJ4))
+ - [[Create an admin configuration API endpoint]]
  
 ### HTTP requests
 
