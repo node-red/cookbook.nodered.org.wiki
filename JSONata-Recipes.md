@@ -24,6 +24,24 @@ Object entities are exposed directly as names, e.g. msg.payload is accessed simp
 
 would return the unique message id. If you end up using functions or other enclosures, you can use $$ to access the top level object.
 
+### Complex example
+
+Extracts the keys and values from the original msg, copies the original msg.payload, adds some extra object data and a timestamp. Illustrates the use of functions and variables.
+
+```json
+(
+    $lookupVals := function($i) { $lookup($$, $i) };
+    $origMsgVals := $map($keys($$), $lookupVals);
+    { 
+      "meta": { "a": 1, "thisIs":"more data" },
+      "origPayload": payload,
+      "origMsgKeys": $keys($$),
+      "origMsgVals": $origMsgVals,
+      "timestamp": $now()
+    }
+)
+```
+
 ## Change Node Recipes
 
 ### Add extra levels to the start of a topic
