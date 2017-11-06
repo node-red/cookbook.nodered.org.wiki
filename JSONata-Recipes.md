@@ -61,6 +61,14 @@ Sometimes you might want to move the content of the msg to msg.payload. For exam
 
 There are undoubtedly other ways to do this in a more automated way.
 
+Taking this slightly further, you can also get the keys and values of the original msg in an array:
+
+```
+(
+    $spread($)
+)
+```
+
 ## Comments/Feedback:
 
 - This doesn't follow the style guide for cookbook recipes, but @knolleary suggests there's a place for a guide on jsonata in the main user guide somewhere.  Keeping this until we find a place for it. - @mblackstock
