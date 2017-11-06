@@ -28,7 +28,7 @@ would return the unique message id. If you end up using functions or other enclo
 
 Extracts the keys and values from the original msg, copies the original msg.payload, adds some extra object data and a timestamp. Illustrates the use of functions and variables.
 
-```json
+```
 (
     $lookupVals := function($i) { $lookup($$, $i) };
     $origMsgVals := $map($keys($$), $lookupVals);
