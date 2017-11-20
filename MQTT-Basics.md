@@ -1,5 +1,12 @@
 Some thoughts for a basics description for MQTT as this comes up a lot in the forums at the moment:
 
+Couple of links to consider including:
+- https://www.hivemq.com/mqtt/ - some great learning info here
+- http://mqtt.org/
+- https://mosquitto.org/
+- http://www.steves-internet-guide.com/mqtt/
+- https://kamilfb.github.io/mqtt-spy/ - very useful MQTT utility
+
 To use MQTT, you need an MQTT Broker which is a separate service that needs to be running somewhere accessible on your local network. Many of us run it on the same Pi that Node-RED is running on. We tend to use an application called Mosquitto as it is available on all platforms and is very compact.
 
 MQTT uses a publish and subscribe model. You publish messages to a "topic". Elsewhere, you subscribe to 1 or more topics to get the data that is published elsewhere. This is helpful, even when only using Node-RED, because it lets you disaggregate your logic between the parts that capture information from somewhere (e.g. a sensor) and the parts that do something useful with that data. So when you have to change things or add new processing, it is easier to do so without disrupting everything else.
