@@ -7,6 +7,7 @@ Couple of links to consider including:
 - http://www.steves-internet-guide.com/mqtt/
 - https://kamilfb.github.io/mqtt-spy/ - very useful MQTT utility
 - http://www.mqtt-dashboard.com/index.html - a public broker for testing
+- https://www.cloudmqtt.com/plans.html - a cloud (SaaS) broker with a free tier
 
 To use MQTT, you need an MQTT Broker which is a separate service that needs to be running somewhere accessible on your local network. Many of us run it on the same Pi that Node-RED is running on. We tend to use an application called Mosquitto as it is available on all platforms and is very compact.
 
