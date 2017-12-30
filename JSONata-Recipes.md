@@ -69,6 +69,72 @@ Taking this slightly further, you can also get the keys and values of the origin
 )
 ```
 
+## Reprocess a payload containing an array
+
+How to process an array/object combination plus calculate a true/false flag from 2 properties in the array.
+
+Example input msg:
+```json
+{
+    "payload": [
+        {
+            "Station ID": "3015432",
+            "Station Name": "Sg.Klang di Tmn Sri Muda 1",
+            "District": "Petaling",
+            "River Basin": "Sg.Klang",
+            "Last Update": "30/12/2017 01:30",
+            "River Level (m)": "1.13",
+            "Normal": "2.80",
+            "Alert": "4.40",
+            "Warning": "4.58",
+            "Danger": "5.00"
+        },
+        {
+            "Station ID": "3015490",
+            "Station Name": "Sg.Damansara di TTDI Jaya",
+            "District": "Petaling",
+            "River Basin": "Sg.Klang",
+            "Last Update": "30/12/2017 01:30",
+            "River Level (m)": "13.35",
+            "Normal": "3.50",
+            "Alert": "7.30",
+            "Warning": "7.80",
+            "Danger": "8.30"
+        }
+    ]
+}
+```
+
+Example JSONata to reformat the output
+```
+payload.(
+	{
+		"station": $.'Station ID',
+    	"name": $.'Station Name',
+        "level": $.'River Level (m)',
+        "alert": $number($.'River Level (m)') > $number($.Alert) ? true : false
+    }
+)
+```
+Produces:
+```json
+[
+  {
+    "station": "3015432",
+    "name": "Sg.Klang di Tmn Sri Muda 1",
+    "level": "1.13",
+    "alert": false
+  },
+  {
+    "station": "3015490",
+    "name": "Sg.Damansara di TTDI Jaya",
+    "level": "13.35",
+    "alert": true
+  }
+]
+```
+See https://groups.google.com/forum/#!topic/node-red/J0020rPetAY for more information.
+
 ## Comments/Feedback:
 
 - This doesn't follow the style guide for cookbook recipes, but @knolleary suggests there's a place for a guide on jsonata in the main user guide somewhere.  Keeping this until we find a place for it. - @mblackstock
