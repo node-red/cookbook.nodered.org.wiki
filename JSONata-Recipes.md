@@ -1,5 +1,7 @@
 # A list of some useful Node-RED flavoured JSONata recipes
 
+NOTE 2018-08-13: Since this doesn't fit nicely in the cookbook, I've [transferred the information to my blog](https://it.knightnet.org.uk/kb/nr-qa/jsonata/), there are some updated examples there as well.
+
 ## General
 
 ### Global and Flow context variables
