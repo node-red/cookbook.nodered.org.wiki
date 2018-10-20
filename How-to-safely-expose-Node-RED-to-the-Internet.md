@@ -4,7 +4,9 @@ These are notes and ideas prior to writing a recipe for the cookbook.
 
 - Websocket security!
 
-  **Websockets do not inherit ANY security features other than TLS**
+  Note that this is no longer correct.
+
+  ~~**Websockets do not inherit ANY security features other than TLS**~~
 
   For this reason, it cannot be recommended to expose any page using raw websockets (ws: or wss:) over
   the Internet __if you need any level of security at all__. E.g. **DO NOT** use websockets if you are
