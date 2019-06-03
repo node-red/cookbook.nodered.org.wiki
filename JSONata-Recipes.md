@@ -110,9 +110,9 @@ Example input msg:
 Example JSONata to reformat the output
 ```
 payload.(
-	{
-		"station": $.'Station ID',
-    	"name": $.'Station Name',
+    {
+        "station": $.'Station ID',
+        "name": $.'Station Name',
         "level": $.'River Level (m)',
         "alert": $number($.'River Level (m)') > $number($.Alert) ? true : false
     }
