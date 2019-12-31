@@ -26,4 +26,4 @@ To get npm to work for you, you may need to edit the `package.json` file to chan
 
 Having got the version ranges right, you can, from time-to-time, run `npm outdated` in the `~/.node-red` folder and you will see which packages have new versions available. Run `npm install` or `npm update` to get the latest versions compatible with the semver ranges specified in `package.json`.
 
-Also node that, where I've used `~/.node-red` in examples above, strictly speaking this might be a different folder if you have not followed the normal installation process. On Windows, `~` is only available if you are using PowerShell or the Ubuntu subsystem, it is not available if using the older CMD shell, in that case, substitute with `%USERPROFILE%`.
+Also note that, where I've used `~/.node-red` in examples above, strictly speaking this might be a different folder if you have not followed the normal installation process. On Windows, `~` is only available if you are using PowerShell or the Ubuntu subsystem, it is not available if using the older CMD shell, in that case, substitute with `%USERPROFILE%`.
