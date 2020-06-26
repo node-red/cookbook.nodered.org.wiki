@@ -28,7 +28,7 @@ Here is a list of the critical files to backup. However, it is **not** safe to a
 
   If used (will be standard from Node-RED version 0.17), defines the extra npm modules installed such as node-red-contrib-* nodes.
 
-- `libs` folder
+- `lib` folder
 
   This contains snippets of flows and JS code saved from the Node-RED admin UI as part of the "Library" feature.
 
